@@ -1,0 +1,12 @@
+﻿,show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in,description
+count,8807,8807,8807,6173,7982,7976,8797,8807,8803,8804,8807,8807
+unique,8807,2,8807,4528,7692,748,1767,,17,220,514,8775
+top,s8807,Movie,Zubaan,Rajiv Chilaka,David Attenborough,United States,"January 1, 2020",,TV-MA,1 Season,"Dramas, International Movies","Paranormal activity at a lush, abandoned property alarms a group eager to redevelop the site, but the eerie events may not be as unearthly as they think."
+freq,1,6131,1,19,19,2818,109,,3207,1793,362,4
+mean,,,,,,,,2014.1801975701146,,,,
+std,,,,,,,,8.819312130834057,,,,
+min,,,,,,,,1925,,,,
+25%,,,,,,,,2013,,,,
+50%,,,,,,,,2017,,,,
+75%,,,,,,,,2019,,,,
+max,,,,,,,,2021,,,,
